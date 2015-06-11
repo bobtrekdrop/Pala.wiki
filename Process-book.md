@@ -1,0 +1,19 @@
+
+# Woensdag 10 juni
+
+- Streamlined Facebook login/logout flow. Now you can logout from your profile/event page, where you go back to the login screen
+- Made query for users at the same event. Now I have to fill the Wall(CollectionViewController) with these users.
+
+# Dinsdag 9 juni
+
+- Made the profile view, where the user's profilepicture, name and age is loaded. The age is calculated from the user's FB birthday, so that it updates when he gets older. For the profilepicture I used SDWebImage, that handles the asynchronous image loading and caching of the image. This will also be used for the Wall.
+- In the same view the user selects his event. The user now selects the event from a TableView, but I want to make this a collectionview later. Right now want to work on the core functionality so that later I'll work on UI.
+
+# Maandag 8 juni
+
+- Worked on improving the asynchronous processes of querying Facebook. Had to read up on completion handlers to split the data handling from the viewcontroller.
+
+# Zondag 7 juni
+
+- Made the login and facebook query. An activity indicator will be shown while the facebook login en query is being done. After that the user will continue to the next view.
+- Made the structure of the UI, really simple for now. I want to get to work on the core functionality.
