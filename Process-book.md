@@ -2,7 +2,7 @@
 - Completed matching users
 - Debugged liking/disliking users
 - Created FB test user's to test interaction between different users
-- Started on implementing Layer, used for chat feature
+- Read up on PubNub & Parse Cloud Code, will be used for chat feature
 
 ### Vrijdag 12 juni
 - Made the collection view with the user's at the same event
