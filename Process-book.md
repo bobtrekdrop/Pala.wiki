@@ -1,3 +1,19 @@
+###
+
+
+### Donderdag 18 juni
+- Streamlined querying users. Now only the relevant users are queried in stead of: query all users -> check which are relevant
+- Person class introduced to represent persons other than the current user. Done for clarity but mostly to not have to query that users time and time again.
+- Made the flow/loading/querying more efficient.
+
+### Dinsdag 16 juni
+- Got chat functionality working :dancer: 
+
+### Maandag 15 juni
+- Implemented PubNub
+- Added push notifications
+- Added cloud code to match users, so that the match will be added to the other user's account as well
+
 ### Zondag 14 juni
 - Completed matching users
 - Debugged liking/disliking users
