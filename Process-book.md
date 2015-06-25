@@ -1,8 +1,39 @@
-###
+### Donderdag 25 juni
+- Made the profile part of the tableview
+- Commented code
+- Structured code to better handle data in appropriate places
+- REPORT.md
 
+### Woensdag 24 juni
+- Chatstable layout
+- App icon
+- More clarity in wall view (e.g. why are there no users shown)
+- Pull to refresh
+- Disable chat push notifications when user is in chat
+
+### Dinsdag 23 juni
+- Made Wall layout
+- Login view layout
+- FB Buttons added
+- Switch to enter if you like boys or girls
+
+### Maandag 22 juni
+- Event tableview layout changed
+
+### Zondag 21 juni
+- SlideMenuController implemented
+
+### Zaterdag 20 juni
+- Finished saving chat history
+- Implemented method to fetch unseen messages from the PubNub server. Fetches only the messages since the last save to userdefaults
+- Push notifications while app is active changed with the LNNotification library, so that it will show up as a ribbon on top of screen in stead of as an alertview
+- Added support for multiple events
+
+### Vrijdag 19 juni
+- Implemented chat with the PubNub library
 
 ### Donderdag 18 juni
-- Streamlined querying users. Now only the relevant users are queried in stead of: query all users -> check which are relevant
+- Streamlined querying users. Now only the relevant users are queried instead of: query all users -> check which are relevant
 - Person class introduced to represent persons other than the current user. Done for clarity but mostly to not have to query that users time and time again.
 - Made the flow/loading/querying more efficient.
 
